@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempo - Modern Digital Agency</title>
+    <link rel="stylesheet" href="css/style.css" />    
+</head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MZN - Modern Digital Agency</title>
+  
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">MZN</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#blog" onclick="showBlog()">Blog</a></li>
+                <li class="dropdown">
+                    <a href="#dropdown">Dropdown ▾</a>
+                    <div class="dropdown-content">
+                        <a href="#pricing">Pricing</a>
+                        <a href="#faq">FAQ</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div id="mainContent">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Welcome to MZN</h1>
+                <p>We are a team of talented engineers and designers creating innovative digital solutions with modern technology</p>
+                <a href="#services" class="cta-button">GET STARTED</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="section-header">
+                <span class="section-label">About</span>
+                <h2 class="section-title">Learn More <span>About Us</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Who We Are?</h2>
+                    <p>We are a group of passionate engineers and creative professionals working together to build meaningful digital experiences. Our mission is to transform ideas into powerful digital solutions that make a real impact in the world.</p>
+                    <a href="#contact" class="about-btn">ABOUT US</a>
+                </div>
+                <div class="about-features">
+                    <div class="feature">
+                        <div class="feature-icon">💼</div>
+                        <h4>Professional Excellence</h4>
+                        <p>We deliver high-quality solutions with attention to detail and professional standards that exceed expectations</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">💎</div>
+                        <h4>Premium Quality</h4>
+                        <p>Our work reflects premium quality standards with modern design principles and cutting-edge technology</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">📡</div>
+                        <h4>Modern Technology</h4>
+                        <p>We stay ahead of the curve by implementing the latest technologies and industry best practices</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">📊</div>
+                        <h4>Data-Driven Results</h4>
+                        <p>Our approach is backed by data analytics and proven methodologies for measurable success</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="section-header">
+                <span class="section-label">Services</span>
+                <h2 class="section-title">Check Our <span>Services</span></h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Digital Marketing</h3>
+                    <p>Comprehensive digital marketing strategies to boost your online presence and drive business growth</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚙</div>
+                    <h3>Web Development</h3>
+                    <p>Custom web applications and websites built with modern frameworks and responsive design principles</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💬</div>
+                    <h3>Brand Strategy</h3>
+                    <p>Strategic branding solutions that create lasting impressions and build strong customer relationships</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📡</div>
+                    <h3>Cloud Solutions</h3>
+                    <p>Scalable cloud infrastructure and deployment solutions for modern business requirements</p>
+                </div>
+            </div>
+            <div class="services-detailed">
+                <div class="service-detail">
+                    <div class="service-detail-icon">👁</div>
+                    <div>
+                        <h4>UI/UX Design</h4>
+                        <p>User-centered design that creates intuitive experiences</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">🔗</div>
+                    <div>
+                        <h4>API Integration</h4>
+                        <p>Seamless integration with third-party services and APIs</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">🎯</div>
+                    <div>
+                        <h4>Performance Optimization</h4>
+                        <p>Speed and performance optimization for better user experience</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">🔮</div>
+                    <div>
+                        <h4>Analytics Setup</h4>
+                        <p>Comprehensive analytics and tracking implementation</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">✈</div>
+                    <div>
+                        <h4>Migration Services</h4>
+                        <p>Smooth migration from legacy systems to modern platforms</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">⭐</div>
+                    <div>
+                        <h4>Quality Assurance</h4>
+                        <p>Rigorous testing processes ensuring bug-free deployments</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">💎</div>
+                    <div>
+                        <h4>Premium Support</h4>
+                        <p>Dedicated support and maintenance for ongoing projects</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">📺</div>
+                    <div>
+                        <h4>Digital Presence</h4>
+                        <p>Complete digital presence management across all platforms</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">🎨</div>
+                    <div>
+                        <h4>Creative Design</h4>
+                        <p>Innovative design solutions that capture your brand essence</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">🚀</div>
+                    <div>
+                        <h4>Launch Strategy</h4>
+                        <p>Strategic planning and execution for successful product launches</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">📊</div>
+                    <div>
+                        <h4>Business Intelligence</h4>
+                        <p>Data analytics and insights to drive business decisions</p>
+                    </div>
+                </div>
+                <div class="service-detail">
+                    <div class="service-detail-icon">☀</div>
+                    <div>
+                        <h4>Growth Solutions</h4>
+                        <p>Scalable solutions designed to grow with your business</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Take the next step towards digital excellence. Our team is ready to turn your vision into reality with cutting-edge solutions tailored to your unique needs. Let's build something amazing together.</p>
+                <a href="#contact" class="cta-button">Get Started Today</a>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio" id="portfolio">
+            <div class="section-header">
+                <span class="section-label">Portfolio</span>
+                <h2 class="section-title">Check Our <span>Portfolio</span></h2>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="app">App</button>
+                <button class="filter-btn" data-filter="card">Card</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image1">E-Commerce Platform</div>
+                </div>
+                <div class="portfolio-item" data-category="app">
+                    <div class="portfolio-image2">Mobile App UI</div>
+                </div>
+                <div class="portfolio-item" data-category="card">
+                    <div class="portfolio-image3">Brand Identity</div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image4">Corporate Website</div>
+                </div>
+                <div class="portfolio-item" data-category="app">
+                    <div class="portfolio-image5">Dashboard Design</div>
+                </div>
+                <div class="portfolio-item" data-category="card">
+                    <div class="portfolio-image6">Marketing Materials</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing" id="pricing">
+            <div class="section-header">
+                <h2 class="section-title">Our Competitive <span>Prices</span></h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-icon">📦</div>
+                    <h3>Starter Plan</h3>
+                    <div class="pricing-price">$0</div>
+                    <div class="pricing-period">/ month</div>
+                    <ul class="pricing-features">
+                        <li>Basic website setup and design</li>
+                        <li>Mobile responsive layout</li>
+                        <li>Basic SEO optimization</li>
+                        <li class="disabled">Advanced analytics dashboard</li>
+                        <li class="disabled">Priority customer support</li>
+                    </ul>
+                    <a href="#" class="pricing-btn">Get Started</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-icon">🚀</div>
+                    <h3>Business Plan</h3>
+                    <div class="pricing-price">$29</div>
+                    <div class="pricing-period">/ month</div>
+                    <ul class="pricing-features">
+                        <li>Complete website development</li>
+                        <li>Custom design and branding</li>
+                        <li>Advanced SEO and marketing tools</li>
+                        <li>Analytics and performance tracking</li>
+                        <li>Dedicated support and maintenance</li>
+                    </ul>
+                    <a href="#" class="pricing-btn">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-icon">✈</div>
+                    <h3>Enterprise Plan</h3>
+                    <div class="pricing-price">$49</div>
+                    <div class="pricing-period">/ month</div>
+                    <ul class="pricing-features">
+                        <li>Full-scale digital transformation</li>
+                        <li>Custom application development</li>
+                        <li>Cloud infrastructure setup</li>
+                        <li>24/7 premium support</li>
+                        <li>Ongoing optimization and updates</li>
+                    </ul>
+                    <a href="#" class="pricing-btn">Get Started</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team" id="team">
+            <div class="section-header">
+                <span class="section-label">Team</span>
+                <h2 class="section-title">Our Expert <span>Team</span></h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-avatar1"></div>
+                    <h4>Walter White</h4>
+                    <p>CEO & Founder</p>
+                </div>
+                <div class="team-member">
+                    <div class="team-avatar2"></div>
+                    <h4>Sarah Johnson</h4>
+                    <p>Design Director</p>
+                </div>
+                <div class="team-member">
+                    <div class="team-avatar3"></div>
+                    <h4>William Anderson</h4>
+                    <p>Lead Developer</p>
+                </div>
+                <div class="team-member">
+                    <div class="team-avatar4"></div>
+                    <h4>Amanda Johnson</h4>
+                    <p>Marketing Manager</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq">
+            <div class="section-header">
+                <span class="section-label">Frequently Asked Questions</span>
+                <h2 class="section-title">Common Questions <span>Answered</span></h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What services do you offer for web development?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer comprehensive web development services including custom website design, e-commerce platforms, web applications, mobile-responsive designs, and ongoing maintenance and support.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>How long does it take to complete a project?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Project timelines vary depending on complexity and requirements. A basic website typically takes 2-4 weeks, while more complex applications may take 2-6 months. We provide detailed timelines during the planning phase.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Do you provide ongoing support and maintenance?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer comprehensive support and maintenance packages to ensure your digital assets remain secure, updated, and performing optimally. Our support includes regular updates, security monitoring, and technical assistance.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Can you help with digital marketing and SEO?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We provide comprehensive digital marketing services including SEO optimization, social media marketing, content strategy, and paid advertising campaigns to help grow your online presence.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What technologies do you specialize in?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We specialize in modern web technologies including React, Node.js, Python, cloud platforms (AWS, Azure), mobile development, and various CMS platforms. We stay current with the latest industry trends and technologies.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>How do you ensure project quality and client satisfaction?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We follow rigorous quality assurance processes, conduct regular client reviews, provide transparent communication throughout the project, and offer revisions to ensure the final product meets your expectations and requirements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="section-header">
+                <span class="section-label">Contact</span>
+                <h2 class="section-title">Need Help? <span>Contact Us</span></h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Business District, New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉</div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@mznagency.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- Blog Page -->
+    <div class="blog-page" id="blogPage">
+        <div class="blog-header">
+            <span class="section-label">Blog</span>
+            <h1 class="section-title">Latest <span>Articles</span></h1>
+            <p>Stay updated with our latest insights, tips, and industry news</p>
+        </div>
+        <div class="blog-grid">
+            <article class="blog-card">
+                <div class="blog-image">Tech Trends 2025</div>
+                <div class="blog-content">
+                    <div class="blog-date">August 5, 2025</div>
+                    <h3 class="blog-title">The Future of Web Development</h3>
+                    <p class="blog-excerpt">Explore the latest trends and technologies that are shaping the future of web development in 2025 and beyond, including AI integration and modern frameworks.</p>
+                    <a href="#" class="blog-link">Read More →</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-image">Design Innovation</div>
+                <div class="blog-content">
+                    <div class="blog-date">August 3, 2025</div>
+                    <h3 class="blog-title">Modern UI/UX Design Principles</h3>
+                    <p class="blog-excerpt">Learn about the essential principles of modern UI/UX design that create engaging user experiences and drive business success.</p>
+                    <a href="#" class="blog-link">Read More →</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-image">Digital Strategy</div>
+                <div class="blog-content">
+                    <div class="blog-date">August 1, 2025</div>
+                    <h3 class="blog-title">Building Successful Digital Products</h3>
+                    <p class="blog-excerpt">A comprehensive guide to building digital products that resonate with your target audience and achieve market success.</p>
+                    <a href="#" class="blog-link">Read More →</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-image">Performance Tips</div>
+                <div class="blog-content">
+                    <div class="blog-date">July 29, 2025</div>
+                    <h3 class="blog-title">Website Performance Optimization</h3>
+                    <p class="blog-excerpt">Essential techniques to improve your website's loading speed and overall performance for better user experience and SEO.</p>
+                    <a href="#" class="blog-link">Read More →</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-image">Mobile First</div>
+                <div class="blog-content">
+                    <div class="blog-date">July 27, 2025</div>
+                    <h3 class="blog-title">Mobile-First Design Approach</h3>
+                    <p class="blog-excerpt">Why mobile-first design is crucial in today's digital landscape and how to implement it effectively for maximum impact.</p>
+                    <a href="#" class="blog-link">Read More →</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-image">Brand Strategy</div>
+                <div class="blog-content">
+                    <div class="blog-date">July 25, 2025</div>
+                    <h3 class="blog-title">Creating a Strong Brand Identity</h3>
+                    <p class="blog-excerpt">Steps to develop a compelling brand identity that stands out in the competitive market and connects with your audience.</p>
+                    <a href="#" class="blog-link">Read More →</a>
+                </div>
+            </article>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MZN Digital Agency</h3>
+                <p>We are a forward-thinking digital agency dedicated to creating innovative solutions that drive business growth. Our team combines creativity with technical expertise to deliver exceptional results.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">Mobile App Development</a></li>
+                    <li><a href="#">Digital Marketing</a></li>
+                    <li><a href="#">Brand Strategy</a></li>
+                    <li><a href="#">UI/UX Design</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>123 Business District<br>New York, NY 10001<br>United States</p>
+                <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+                <p><strong>Email:</strong> hello@mznagency.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© Copyright <strong>MZN Digital Agency</strong>. All Rights Reserved</p>
+            <p>Designed with ❤️ by MZN Team</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Portfolio filtering
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                const items = document.querySelectorAll('.portfolio-item');
+                
+                items.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                        item.style.opacity = '0';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                        }, 100);
+                    } else {
+                        item.style.opacity = '0';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // FAQ toggle
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const faqAnswer = faqItem.querySelector('.faq-answer');
+            
+            faqItem.classList.toggle('active');
+            faqAnswer.classList.toggle('active');
+        }
+
+        // Contact form submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            event.target.reset();
+        }
+
+        // Active navigation link highlighting
+        function updateActiveNavLink() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // Blog page functionality
+        function showBlog() {
+            document.getElementById('mainContent').style.display = 'none';
+            document.getElementById('blogPage').classList.add('active');
+            
+            // Update navigation
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.classList.remove('active');
+            });
+            document.querySelector('a[onclick="showBlog()"]').classList.add('active');
+        }
+
+        function showHome() {
+            document.getElementById('mainContent').style.display = 'block';
+            document.getElementById('blogPage').classList.remove('active');
+            updateActiveNavLink();
+        }
+
+        // Update navigation for other links
+        document.querySelectorAll('.nav-links a:not([onclick="showBlog()"])').forEach(link => {
+            link.addEventListener('click', showHome);
+        });
+
+        // Navbar background change on scroll - UPDATED TO TURN BLACK
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            // Update active nav link only if on main content
+            if (!document.getElementById('blogPage').classList.contains('active')) {
+                updateActiveNavLink();
+            }
+        });
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', () => {
+            updateActiveNavLink();
+        });
+    </script>
+</body>
+</html>
